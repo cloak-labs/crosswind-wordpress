@@ -1,0 +1,14 @@
+{
+  "name": "crosswind/wordpress",
+  "description": "WordPress adapter for Crosswind content-compiled CSS. Raw parse_blocks() is the default; pass a block parser for a richer inventory.",
+  "type": "library",
+  "license": "Apache-2.0",
+  "require": {
+    "php": ">=8.2"
+  },
+  "autoload": {
+    "psr-4": {
+      "Crosswind\\WordPress\\": "src/"
+    }
+  }
+}
