@@ -1,8 +1,13 @@
 {
   "name": "crosswind/wordpress",
-  "description": "WordPress adapter for Crosswind content-compiled CSS. Raw parse_blocks() is the default; pass a block parser for a richer inventory.",
+  "description": "Export published block names, variants and CSS classes from WordPress for Crosswind.",
   "type": "library",
   "license": "Apache-2.0",
+  "support": {
+    "source": "https://github.com/crosswind-labs/crosswind-wordpress",
+    "issues": "https://github.com/crosswind-labs/crosswind-wordpress/issues",
+    "security": "https://github.com/crosswind-labs/crosswind-wordpress/security/policy"
+  },
   "require": {
     "php": ">=8.2"
   },
